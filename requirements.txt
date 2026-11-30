@@ -1,0 +1,5 @@
+streamlit              # Web uygulaması oluşturma
+tensorflow             # Model yükleme ve tahmin yapma
+pillow                 # Görüntü dosyalarını açma
+numpy                  # Sayısal dizi ve matris işlemleri
+opencv-python-headless # Görüntü işleme ve boyutlandırma
